@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://eupa45fccys5"]
+
+[ext_resource type="Script" uid="uid://csxievpne4l8c" path="res://assets/fishes/fish_3.gd" id="1_2vm58"]
+[ext_resource type="Texture2D" uid="uid://dkxk4g8gluuiq" path="res://assets/fishes/fish3.png" id="1_t1v3o"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dqxko"]
+size = Vector2(1192, 705)
+
+[node name="Area2D" type="Area2D" unique_id=1289324833]
+script = ExtResource("1_2vm58")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=499843151]
+texture = ExtResource("1_t1v3o")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1575139896]
+position = Vector2(1, 1.5)
+shape = SubResource("RectangleShape2D_dqxko")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

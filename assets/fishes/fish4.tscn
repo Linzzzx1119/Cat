@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cjm2k2503ft20"]
+
+[ext_resource type="Texture2D" uid="uid://b1anqxbypk353" path="res://assets/fishes/fish4.png" id="1_ft2tm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_qkns4"]
+radius = 579.03107
+
+[node name="Area2D" type="Area2D" unique_id=676312356]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=568878957]
+position = Vector2(-4.75, -5.75)
+scale = Vector2(1.01, 1)
+texture = ExtResource("1_ft2tm")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=230302840]
+shape = SubResource("CircleShape2D_qkns4")

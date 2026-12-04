@@ -11,7 +11,8 @@ repeat_size = Vector2(1155, 0)
 autoscroll = Vector2(-50, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="OceanBackground" unique_id=1439105372]
-scale = Vector2(0.165, 0.165)
+position = Vector2(10.000015, -96)
+scale = Vector2(0.1652621, 0.165)
 texture = ExtResource("1_ig7tw")
 centered = false
 
@@ -20,7 +21,7 @@ repeat_size = Vector2(1188.58, 0)
 autoscroll = Vector2(-50, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="Ground" unique_id=1735902771]
-position = Vector2(0, 112)
+position = Vector2(1, 110)
 scale = Vector2(0.67, 0.67)
 texture = ExtResource("2_0xm2m")
 centered = false

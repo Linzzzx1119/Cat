@@ -11,4 +11,4 @@ script = ExtResource("1_nnt78")
 script = null
 
 [node name="JumpCat" parent="." unique_id=292744305 instance=ExtResource("2_nnt78")]
-position = Vector2(6.999999, -104.000015)
+position = Vector2(6.9999995, -131)

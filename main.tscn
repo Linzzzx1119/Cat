@@ -8,7 +8,7 @@
 
 [node name="OceanBackground" type="Parallax2D" parent="." unique_id=1255183025]
 repeat_size = Vector2(1155, 0)
-autoscroll = Vector2(-50, 0)
+autoscroll = Vector2(-100, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="OceanBackground" unique_id=1439105372]
 scale = Vector2(0.165, 0.165)

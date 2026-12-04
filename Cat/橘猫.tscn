@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://cyatqt4hsa0oi" path="res://Cat/橘猫.gd" id="1_xclvo"]
 
 [node name="Area2D" type="Area2D" unique_id=1167560482]
+scale = Vector2(0.2, 0.2)
 script = ExtResource("1_xclvo")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=961067144]

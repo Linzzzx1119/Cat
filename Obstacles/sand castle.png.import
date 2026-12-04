@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://hrh1fiohho6i"
-path="res://.godot/imported/pixil-frame-0 (7)_副本.png-94cfaa34f11636677d8a01aa339c2b57.ctex"
+uid="uid://dsfsd18mrjuqh"
+path="res://.godot/imported/sand castle.png-720c7eaa80dcc128293861c7435cd03e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Obstacles/pixil-frame-0 (7)_副本.png"
-dest_files=["res://.godot/imported/pixil-frame-0 (7)_副本.png-94cfaa34f11636677d8a01aa339c2b57.ctex"]
+source_file="res://Obstacles/sand castle.png"
+dest_files=["res://.godot/imported/sand castle.png-720c7eaa80dcc128293861c7435cd03e.ctex"]
 
 [params]
 

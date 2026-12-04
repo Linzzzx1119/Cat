@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c5rd2osk6pw4e"
-path="res://.godot/imported/pixil-frame-0 (4).png-051b19a827e2319e66175f9e50937ff2.ctex"
+path="res://.godot/imported/orange coral.png-05c7003ffb5f90359fbad452b8b3fc5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Obstacles/pixil-frame-0 (4).png"
-dest_files=["res://.godot/imported/pixil-frame-0 (4).png-051b19a827e2319e66175f9e50937ff2.ctex"]
+source_file="res://Obstacles/orange coral.png"
+dest_files=["res://.godot/imported/orange coral.png-05c7003ffb5f90359fbad452b8b3fc5f.ctex"]
 
 [params]
 

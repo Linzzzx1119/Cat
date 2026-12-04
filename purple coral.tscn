@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://dixghccxd47r6"]
+
+[ext_resource type="Texture2D" uid="uid://hrh1fiohho6i" path="res://Obstacles/purple coral.png" id="1_ui37k"]
+
+[node name="Area2D" type="Area2D" unique_id=1531988102]
+
+[node name="PurpleCoral" type="Sprite2D" parent="." unique_id=1719565218]
+position = Vector2(4, 32)
+scale = Vector2(0.16823529, 0.14470588)
+texture = ExtResource("1_ui37k")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=2127513362]
+polygon = PackedVector2Array(-1, 4, 13, 13, 44, 35, -24, 35, -15, 26, -37, 7, -53, -18, -26, -28, -24, -56, 37, -31, 38, 7, 17, 15, 0, -1)

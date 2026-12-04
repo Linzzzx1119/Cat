@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c13c62s1ox0b8" path="res://background/海底.jpg" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://b3lg66efjfc1" path="res://background/像素风灰岩地面平台.png" id="2_0xm2m"]
-[ext_resource type="PackedScene" uid="uid://b4hp515k1a6gf" path="res://Cat/catplayer.tscn" id="3_h2yge"]
+[ext_resource type="PackedScene" uid="uid://2n3nucf2wmx4" path="res://sand castle.tscn" id="3_h2yge"]
 
 [node name="Main" type="Node2D" unique_id=1628165358]
 
@@ -11,7 +11,8 @@ repeat_size = Vector2(1155, 0)
 autoscroll = Vector2(-100, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="OceanBackground" unique_id=1439105372]
-scale = Vector2(0.165, 0.165)
+position = Vector2(10.000015, -96)
+scale = Vector2(0.1652621, 0.165)
 texture = ExtResource("1_ig7tw")
 centered = false
 
@@ -20,10 +21,10 @@ repeat_size = Vector2(1188.58, 0)
 autoscroll = Vector2(-50, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="Ground" unique_id=1735902771]
-position = Vector2(0, 112)
+position = Vector2(1, 110)
 scale = Vector2(0.67, 0.67)
 texture = ExtResource("2_0xm2m")
 centered = false
 
-[node name="catplayer" parent="." unique_id=1081864306 instance=ExtResource("3_h2yge")]
-position = Vector2(154, 548)
+[node name="sand castle" parent="." unique_id=883517286 instance=ExtResource("3_h2yge")]
+position = Vector2(1073, 483)

@@ -3,13 +3,13 @@
 [ext_resource type="Texture2D" uid="uid://c13c62s1ox0b8" path="res://background/海底.jpg" id="1_ig7tw"]
 [ext_resource type="Texture2D" uid="uid://b3lg66efjfc1" path="res://background/像素风灰岩地面平台.png" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://2n3nucf2wmx4" path="res://sand castle.tscn" id="3_h2yge"]
-[ext_resource type="PackedScene" uid="uid://b4hp515k1a6gf" path="res://Cat/catplayer.tscn" id="4_1bvp3"]
+[ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="4_1bvp3"]
 
 [node name="Main" type="Node2D" unique_id=1628165358]
 
 [node name="OceanBackground" type="Parallax2D" parent="." unique_id=1255183025]
 repeat_size = Vector2(1155, 0)
-autoscroll = Vector2(-50, 0)
+autoscroll = Vector2(-100, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="OceanBackground" unique_id=1439105372]
 position = Vector2(10.000015, -96)
@@ -30,5 +30,5 @@ centered = false
 [node name="sand castle" parent="." unique_id=883517286 instance=ExtResource("3_h2yge")]
 position = Vector2(1073, 483)
 
-[node name="catplayer" parent="." unique_id=1081864306 instance=ExtResource("4_1bvp3")]
-position = Vector2(160, 544)
+[node name="purple coral" parent="." unique_id=1531988102 instance=ExtResource("4_1bvp3")]
+position = Vector2(1760, 504)

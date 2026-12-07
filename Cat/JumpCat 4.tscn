@@ -2,7 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://d33h4ge4dlls6" path="res://Cat/橘猫跳.png" id="1_vnwt6"]
 
-[node name="Area2D" type="Area2D" unique_id=292744305]
+[node name="Area2D" type="Area2D" unique_id=292744305 groups=["catplayer"]]
 scale = Vector2(0.2, 0.2)
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1013495576]

@@ -35,3 +35,5 @@ shape = SubResource("RectangleShape2D_r1gvo")
 position = Vector2(63.95247, 16.211744)
 scale = Vector2(1.0682915, -1.0083187)
 shape = SubResource("RectangleShape2D_mcmyu")
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

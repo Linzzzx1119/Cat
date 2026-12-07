@@ -6,24 +6,24 @@
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ono6"]
 bg_color = Color(0.2509804, 0.972549, 0.9411765, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 2000
+corner_radius_top_right = 2000
+corner_radius_bottom_right = 2000
+corner_radius_bottom_left = 2000
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_biwpy"]
 bg_color = Color(0.08055916, 0.633641, 0.6145904, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 2000
+corner_radius_top_right = 2000
+corner_radius_bottom_right = 2000
+corner_radius_bottom_left = 2000
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wkiqc"]
 bg_color = Color(0.2509804, 0.972549, 0.9411765, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 2000
+corner_radius_top_right = 2000
+corner_radius_bottom_right = 2000
+corner_radius_bottom_left = 2000
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_xwpqq"]
 

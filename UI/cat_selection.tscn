@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://crys6urqxxsef" path="res://UI/cat_selection.gd" id="1_pokub"]
 [ext_resource type="Texture2D" uid="uid://dqlkh3lmta5m1" path="res://Cat/虎斑猫.png" id="2_66mt0"]
 [ext_resource type="Texture2D" uid="uid://b00ca56r8ryss" path="res://Cat/橘猫.png" id="3_q1ium"]
+[ext_resource type="Texture2D" uid="uid://8bu56xyqtfbw" path="res://Cat/UI布偶.png" id="4_pokub"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="5_pokub"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_smges"]
@@ -48,6 +49,36 @@ corner_radius_top_left = 100
 corner_radius_top_right = 100
 corner_radius_bottom_right = 100
 corner_radius_bottom_left = 100
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwpqq"]
+bg_color = Color(0.92941177, 0.9607843, 0.78039217, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jbn6b"]
+bg_color = Color(0.83002746, 0.7545682, 0.29491213, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ono6"]
+bg_color = Color(0.92941177, 0.9607843, 0.78039217, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wfiwe"]
+bg_color = Color(0.54509807, 0.94509804, 0.99215686, 1)
+corner_radius_top_left = 45
+corner_radius_top_right = 45
+corner_radius_bottom_right = 45
+corner_radius_bottom_left = 45
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xpkrf"]
+bg_color = Color(0.08045039, 0.672135, 0.727019, 1)
+corner_radius_top_left = 45
+corner_radius_top_right = 45
+corner_radius_bottom_right = 45
+corner_radius_bottom_left = 45
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4hkxj"]
+bg_color = Color(0.54509807, 0.94509804, 0.99215686, 1)
+corner_radius_top_left = 45
+corner_radius_top_right = 45
+corner_radius_bottom_right = 45
+corner_radius_bottom_left = 45
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v8is4"]
 bg_color = Color(0.95686275, 0.78039217, 0.84705883, 1)
@@ -109,6 +140,9 @@ offset_left = 312.0
 offset_top = 168.0
 offset_right = 563.0
 offset_bottom = 419.0
+theme_override_styles/normal = SubResource("StyleBoxFlat_xwpqq")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jbn6b")
+theme_override_styles/hover = SubResource("StyleBoxFlat_6ono6")
 toggle_mode = true
 button_group = SubResource("ButtonGroup_q1ium")
 
@@ -116,11 +150,16 @@ button_group = SubResource("ButtonGroup_q1ium")
 layout_mode = 0
 offset_left = 592.0
 offset_top = 168.0
-offset_right = 2813.2385
-offset_bottom = 2389.2388
-scale = Vector2(0.113, 0.113)
+offset_right = 1624.9218
+offset_bottom = 1200.9218
+scale = Vector2(0.243, 0.243)
+theme_override_styles/normal = SubResource("StyleBoxFlat_wfiwe")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_xpkrf")
+theme_override_styles/hover = SubResource("StyleBoxFlat_4hkxj")
 toggle_mode = true
 button_group = SubResource("ButtonGroup_q1ium")
+icon = ExtResource("4_pokub")
+icon_alignment = 1
 
 [node name="BackButton" type="Button" parent="." unique_id=1626136271]
 layout_mode = 0

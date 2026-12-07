@@ -16,4 +16,7 @@ func _on_menu_pressed() -> void:
 
 
 func _on_restart_pressed() -> void:
-	get_tree().change_scene_to_file("res://main_under_sea.tscn")
+	if GameData.selected_map == "undersea":
+		get_tree().change_scene_to_file("res://main_under_sea.tscn")
+	elif GameData.selected_map == "seashore":
+		get_tree().change_scene_to_file("res://main_seashore.tscn")

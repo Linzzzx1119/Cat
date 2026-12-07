@@ -19,7 +19,7 @@ size = Vector2(2358, 319)
 
 [node name="OceanBackground" type="Parallax2D" parent="." unique_id=1255183025]
 repeat_size = Vector2(1155, 0)
-autoscroll = Vector2(-500, 0)
+autoscroll = Vector2(-100, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="OceanBackground" unique_id=1439105372]
 position = Vector2(10.000015, -96)
@@ -52,16 +52,17 @@ position = Vector2(108, 218)
 shape = SubResource("RectangleShape2D_3hvdu")
 
 [node name="purple coral" parent="." unique_id=1531988102 instance=ExtResource("6_tvh85")]
-position = Vector2(1853, 505)
+position = Vector2(1771, 514)
 
 [node name="catplayer" parent="." unique_id=1081864306 instance=ExtResource("7_itcow")]
 position = Vector2(136, 438.99997)
 scale = Vector2(0.7326683, 0.72941923)
+
 [node name="purple coral2" parent="." unique_id=1164745888 instance=ExtResource("7_ikva0")]
-position = Vector2(1159, 509)
+position = Vector2(703, 514)
 
 [node name="purple coral3" parent="." unique_id=1793039494 instance=ExtResource("8_0dip8")]
-position = Vector2(2288, 514)
+position = Vector2(2684, 521)
 
 [node name="purple coral4" parent="." unique_id=1409421033 instance=ExtResource("9_r71t5")]
-position = Vector2(1450, 497)
+position = Vector2(1285, 514)

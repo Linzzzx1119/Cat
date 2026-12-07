@@ -62,4 +62,5 @@ position = Vector2(1082, 476)
 position = Vector2(1649, 514)
 
 [node name="catplayer" parent="." unique_id=1081864306 instance=ExtResource("5_lquwl")]
-position = Vector2(158, 400)
+position = Vector2(146, 429)
+scale = Vector2(0.76, 0.80000246)

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bwwqb5fsqq7fw" path="res://UI/map_selection.gd" id="1_xt65o"]
 [ext_resource type="Texture2D" uid="uid://c13c62s1ox0b8" path="res://background/海底.jpg" id="2_dhj3i"]
-[ext_resource type="Texture2D" uid="uid://yx2r6qbmtv8i" path="res://pixil-frame-0.png" id="3_jbn6b"]
+[ext_resource type="Texture2D" uid="uid://crpjimplxivxf" path="res://background/SeaShore.png" id="3_jbn6b"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="3_xwpqq"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ono6"]

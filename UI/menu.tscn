@@ -1,0 +1,98 @@
+[gd_scene format=3 uid="uid://n7wmcbkog8q6"]
+
+[ext_resource type="Script" uid="uid://db7q7lctq6l0j" path="res://UI/menu.gd" id="1_wfiwe"]
+[ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="2_wfiwe"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lti8b"]
+bg_color = Color(0.95686275, 0.78039217, 0.84705883, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ouk20"]
+bg_color = Color(0.9647059, 0.87058824, 0.6627451, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mae5d"]
+bg_color = Color(0.78431374, 0.8352941, 0.94509804, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Menu" type="Control" unique_id=1703046025]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wfiwe")
+metadata/_edit_use_anchors_ = true
+
+[node name="Background" type="ColorRect" parent="." unique_id=315802866]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.5872753, 0.9867578, 0.9607515, 1)
+
+[node name="GameTitle" type="Label" parent="." unique_id=95011468]
+layout_mode = 0
+offset_left = 96.0
+offset_top = 88.0
+offset_right = 1056.0
+offset_bottom = 168.0
+theme_override_fonts/font = ExtResource("2_wfiwe")
+theme_override_font_sizes/font_size = 80
+text = "CaTCaTCaTCaT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ChooseCatButton" type="Button" parent="." unique_id=1845346238]
+layout_mode = 0
+offset_left = 112.0
+offset_top = 488.0
+offset_right = 235.33331
+offset_bottom = 533.3334
+scale = Vector2(1.5, 1.5)
+theme_override_colors/font_color = Color(0.5882353, 0.9882353, 0.9607843, 1)
+theme_override_fonts/font = ExtResource("2_wfiwe")
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_lti8b")
+text = "Cat"
+
+[node name="ChooseMapButton" type="Button" parent="." unique_id=1513681086]
+layout_mode = 0
+offset_left = 416.0
+offset_top = 488.0
+offset_right = 539.0
+offset_bottom = 535.0
+scale = Vector2(1.5, 1.5)
+theme_override_colors/font_color = Color(0.5882353, 0.9882353, 0.9607843, 1)
+theme_override_fonts/font = ExtResource("2_wfiwe")
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_ouk20")
+text = "Map"
+
+[node name="Start" type="Button" parent="." unique_id=2097499573]
+layout_mode = 0
+offset_left = 736.0
+offset_top = 488.0
+offset_right = 939.3333
+offset_bottom = 535.3334
+scale = Vector2(1.5, 1.5)
+theme_override_colors/font_color = Color(0.5882353, 0.9882353, 0.9607843, 1)
+theme_override_fonts/font = ExtResource("2_wfiwe")
+theme_override_font_sizes/font_size = 34
+theme_override_styles/normal = SubResource("StyleBoxFlat_mae5d")
+text = "Start"
+
+[connection signal="pressed" from="ChooseCatButton" to="." method="_on_choose_cat_button_pressed"]
+[connection signal="pressed" from="ChooseMapButton" to="." method="_on_choose_map_button_pressed"]

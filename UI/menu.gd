@@ -17,3 +17,7 @@ func _on_choose_cat_button_pressed() -> void:
 
 func _on_choose_map_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://UI/map_selection.tscn")
+
+
+func _on_start_pressed() -> void:
+	get_tree().change_scene_to_file("res://main_under_sea.tscn")

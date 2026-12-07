@@ -18,12 +18,12 @@ size = Vector2(1186, 319)
 
 [node name="OceanBackground" type="Parallax2D" parent="." unique_id=1255183025]
 repeat_size = Vector2(1155, 0)
-autoscroll = Vector2(-100, 0)
+autoscroll = Vector2(-500, 0)
 
 [node name="Sprite2D" type="Sprite2D" parent="OceanBackground" unique_id=1439105372]
 position = Vector2(10.000015, -96)
 scale = Vector2(0.1652621, 0.165)
-texture = ExtResource("1_ig7tw")
+texture = ExtResource("1_05jr6")
 centered = false
 
 [node name="SeashoreBackgroun" type="Parallax2D" parent="." unique_id=1600957698]
@@ -46,7 +46,7 @@ shape = SubResource("RectangleShape2D_tello")
 [node name="Sprite2D" type="Sprite2D" parent="Ground" unique_id=1735902771]
 position = Vector2(1, 110)
 scale = Vector2(0.67, 0.67)
-texture = ExtResource("2_0xm2m")
+texture = ExtResource("2_3hvdu")
 centered = false
 
 [node name="Area2D" parent="." unique_id=1338925745 instance=ExtResource("3_1bvp3")]
@@ -55,10 +55,10 @@ position = Vector2(447, 567)
 [node name="Area2D2" parent="." unique_id=1876997955 instance=ExtResource("4_272bh")]
 position = Vector2(758, 264)
 
-[node name="sand castle" parent="." unique_id=883517286 instance=ExtResource("3_h2yge")]
+[node name="sand castle" parent="." unique_id=883517286 instance=ExtResource("5_r71t5")]
 position = Vector2(1073, 483)
 
-[node name="purple coral" parent="." unique_id=1531988102 instance=ExtResource("4_1bvp3")]
+[node name="purple coral" parent="." unique_id=1531988102 instance=ExtResource("6_tvh85")]
 position = Vector2(1760, 504)
 
 [node name="catplayer" parent="." unique_id=1081864306 instance=ExtResource("5_lquwl")]

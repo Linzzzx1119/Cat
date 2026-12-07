@@ -3,7 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://b00ca56r8ryss" path="res://Cat/橘猫.png" id="1_os45g"]
 [ext_resource type="Script" uid="uid://dxurmogtia1ux" path="res://Cat/catplayer.gd" id="1_xclvo"]
 
-[node name="Area2D" type="Area2D" unique_id=1167560482]
+[node name="Area2D" type="Area2D" unique_id=1167560482 groups=["catplayer"]]
 scale = Vector2(0.25, 0.25)
 script = ExtResource("1_xclvo")
 

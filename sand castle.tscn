@@ -3,15 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://dsfsd18mrjuqh" path="res://Obstacles/sand castle.png" id="1_7mw5e"]
 [ext_resource type="Script" uid="uid://cqa6hrsvagi6e" path="res://sand_castle.gd" id="1_ydvw8"]
 
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_yqak8"]
-size = Vector2(76.758064, 128.43161)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_r1gvo"]
-size = Vector2(46.584484, 90.31893)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_mcmyu"]
-size = Vector2(46.8927, 88.837494)
-
 [node name="sand castle" type="Area2D" unique_id=883517286]
 script = ExtResource("1_ydvw8")
 
@@ -21,19 +12,7 @@ scale = Vector2(0.19124998, 0.15624999)
 texture = ExtResource("1_7mw5e")
 centered = false
 
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="." unique_id=1020970717]
-position = Vector2(-0.9999976, -1.7499971)
-scale = Vector2(1.0682915, -1.0083187)
-shape = SubResource("RectangleShape2D_yqak8")
-
-[node name="CollisionShape2D3" type="CollisionShape2D" parent="." unique_id=1159329564]
-position = Vector2(-66.882904, 16.464863)
-scale = Vector2(1.0682915, -1.0083187)
-shape = SubResource("RectangleShape2D_r1gvo")
-
-[node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=1649294621]
-position = Vector2(63.95247, 16.211744)
-scale = Vector2(1.0682915, -1.0083187)
-shape = SubResource("RectangleShape2D_mcmyu")
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1700110551]
+polygon = PackedVector2Array(-91, 61, -90, 28, -86, 27, -85, -2, -91, -3, -91, -7, -97, -8, -97, -28, -94, -28, -92, -32, -87, -32, -86, -27, -80, -28, -80, -31, -55, -31, -54, -27, -50, -27, -49, -33, -43, -33, -43, -29, -38, -28, -37, -8, -43, -8, -43, -4, -48, -4, -48, 6, -37, 8, -37, -4, -30, -3, -30, -22, -25, -23, -25, -38, -30, -38, -30, -43, -38, -43, -37, -68, -30, -68, -30, -72, -17, -73, -17, -68, -12, -68, -12, -72, -6, -73, -6, -92, 31, -93, 31, -83, 25, -82, 25, -79, 2, -79, 2, -72, 12, -72, 12, -68, 18, -68, 18, -72, 32, -71, 32, -67, 35, -67, 35, -43, 31, -43, 31, -37, 25, -38, 24, -23, 29, -23, 29, -5, 35, -2, 37, 8, 52, 8, 50, -1, 43, -3, 43, -7, 38, -7, 38, -28, 43, -31, 91, -32, 98, -28, 97, -6, 85, -1, 85, 32, 93, 33, 93, 62, 87, 62, 87, 68, -85, 68, -84, 61)
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

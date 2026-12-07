@@ -2,51 +2,52 @@
 
 [ext_resource type="Script" uid="uid://bwwqb5fsqq7fw" path="res://UI/map_selection.gd" id="1_xt65o"]
 [ext_resource type="Texture2D" uid="uid://c13c62s1ox0b8" path="res://background/海底.jpg" id="2_dhj3i"]
+[ext_resource type="Texture2D" uid="uid://yx2r6qbmtv8i" path="res://pixil-frame-0.png" id="3_jbn6b"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="3_xwpqq"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ono6"]
 bg_color = Color(0.2509804, 0.972549, 0.9411765, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 2000
+corner_radius_top_right = 2000
+corner_radius_bottom_right = 2000
+corner_radius_bottom_left = 2000
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_biwpy"]
 bg_color = Color(0.08055916, 0.633641, 0.6145904, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 2000
+corner_radius_top_right = 2000
+corner_radius_bottom_right = 2000
+corner_radius_bottom_left = 2000
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wkiqc"]
 bg_color = Color(0.2509804, 0.972549, 0.9411765, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 2000
+corner_radius_top_right = 2000
+corner_radius_bottom_right = 2000
+corner_radius_bottom_left = 2000
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_xwpqq"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwpqq"]
 bg_color = Color(0.9254902, 0.8901961, 0.7764706, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 1450
+corner_radius_top_right = 1450
+corner_radius_bottom_right = 1450
+corner_radius_bottom_left = 1450
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_q6qa7"]
 bg_color = Color(0.8, 0.58431375, 0.3764706, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 1450
+corner_radius_top_right = 1450
+corner_radius_bottom_right = 1450
+corner_radius_bottom_left = 1450
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bso3i"]
 bg_color = Color(0.9254902, 0.8901961, 0.7764706, 1)
-corner_radius_top_left = 100
-corner_radius_top_right = 100
-corner_radius_bottom_right = 100
-corner_radius_bottom_left = 100
+corner_radius_top_left = 1450
+corner_radius_top_right = 1450
+corner_radius_bottom_right = 1450
+corner_radius_bottom_left = 1450
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jbn6b"]
 bg_color = Color(0.9647059, 0.87058824, 0.6627451, 1)
@@ -77,9 +78,9 @@ metadata/_edit_use_anchors_ = true
 [node name="海底" type="Button" parent="." unique_id=1749587085]
 layout_mode = 0
 offset_left = 632.0
-offset_top = 136.0
+offset_top = 192.0
 offset_right = 9271.999
-offset_bottom = 5575.999
+offset_bottom = 5631.999
 scale = Vector2(0.05, 0.05)
 theme_override_styles/normal = SubResource("StyleBoxFlat_6ono6")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_biwpy")
@@ -91,26 +92,39 @@ icon_alignment = 1
 
 [node name="海边" type="Button" parent="." unique_id=147651581]
 layout_mode = 0
-offset_left = 96.0
-offset_top = 136.0
-offset_right = 528.0
-offset_bottom = 408.0
+offset_left = 88.0
+offset_top = 192.00002
+offset_right = 6172.506
+offset_bottom = 4022.9858
+scale = Vector2(0.071, 0.071)
 theme_override_styles/normal = SubResource("StyleBoxFlat_xwpqq")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_q6qa7")
 theme_override_styles/hover = SubResource("StyleBoxFlat_bso3i")
 toggle_mode = true
 button_group = SubResource("ButtonGroup_xwpqq")
+icon = ExtResource("3_jbn6b")
+icon_alignment = 1
 
 [node name="BackButton" type="Button" parent="." unique_id=1126151770]
 layout_mode = 0
-offset_left = 872.0
-offset_top = 528.0
-offset_right = 1040.0
-offset_bottom = 570.0
+offset_left = 896.0
+offset_top = 536.0
+offset_right = 1064.0
+offset_bottom = 578.0
 theme_override_colors/font_color = Color(0.6156863, 0.9882353, 0.9647059, 1)
 theme_override_fonts/font = ExtResource("3_xwpqq")
 theme_override_font_sizes/font_size = 34
 theme_override_styles/normal = SubResource("StyleBoxFlat_jbn6b")
 text = "Back"
+
+[node name="Label" type="Label" parent="." unique_id=751920169]
+layout_mode = 0
+offset_left = 88.0
+offset_top = 56.0
+offset_right = 1048.0
+offset_bottom = 120.0
+theme_override_fonts/font = ExtResource("3_xwpqq")
+theme_override_font_sizes/font_size = 64
+text = "Choose Your Map"
 
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

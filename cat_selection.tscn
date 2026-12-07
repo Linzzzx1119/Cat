@@ -45,8 +45,10 @@ offset_bottom = 40.0
 
 [node name="布偶猫" type="TextureButton" parent="." unique_id=1759022177]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 3.0
+offset_top = 1.0
+offset_right = 43.0
+offset_bottom = 41.0
 
 [node name="BackButton" type="Button" parent="." unique_id=1626136271]
 layout_mode = 0

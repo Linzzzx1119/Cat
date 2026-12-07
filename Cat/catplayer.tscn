@@ -1,14 +1,15 @@
 [gd_scene format=3 uid="uid://b4hp515k1a6gf"]
 
 [ext_resource type="Script" uid="uid://dxurmogtia1ux" path="res://Cat/catplayer.gd" id="1_nnt78"]
-[ext_resource type="PackedScene" uid="uid://c0x5vpg1tl1m3" path="res://Cat/WalkCat 4.tscn" id="1_xu1g7"]
 [ext_resource type="PackedScene" uid="uid://c2icp7gu5bn32" path="res://Cat/JumpCat 4.tscn" id="2_nnt78"]
+[ext_resource type="PackedScene" uid="uid://uxid7rx3xh1u" path="res://Cat/WalkCat 4.tscn" id="3_nnt78"]
 
 [node name="catplayer" type="Node2D" unique_id=1081864306]
 script = ExtResource("1_nnt78")
 
-[node name="WalkCat" parent="." unique_id=1167560482 instance=ExtResource("1_xu1g7")]
-script = null
-
 [node name="JumpCat" parent="." unique_id=292744305 instance=ExtResource("2_nnt78")]
-position = Vector2(6.9999995, -271.00003)
+position = Vector2(25, -198.00002)
+
+[node name="Area2D" parent="." unique_id=1167560482 instance=ExtResource("3_nnt78")]
+position = Vector2(33, 44)
+script = null

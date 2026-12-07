@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://c0x5vpg1tl1m3"]
+[gd_scene format=3 uid="uid://bddg5ms3t62cx"]
 
 [ext_resource type="Texture2D" uid="uid://b00ca56r8ryss" path="res://Cat/橘猫.png" id="1_os45g"]
 [ext_resource type="Script" uid="uid://dxurmogtia1ux" path="res://Cat/catplayer.gd" id="1_xclvo"]

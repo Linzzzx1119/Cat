@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b4cngjbdgov7p"]
+
+[ext_resource type="Script" uid="uid://bnclb552w403c" path="res://purple_coral.gd" id="1_61xuo"]
+[ext_resource type="Texture2D" uid="uid://hrh1fiohho6i" path="res://Obstacles/purple coral.png" id="2_8u7o2"]
+
+[node name="purple coral" type="Area2D" unique_id=1531988102]
+script = ExtResource("1_61xuo")
+
+[node name="PurpleCoral" type="Sprite2D" parent="." unique_id=1719565218]
+position = Vector2(4, 32)
+scale = Vector2(0.16823529, 0.14470588)
+texture = ExtResource("2_8u7o2")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=135563332]
+polygon = PackedVector2Array(-24, -55, -24, -48, -14, -28, -30, -32, -53, -16, -53, -7, -25, 1, -36, 2, -36, 11, -29, 19, -24, 22, -13, 22, -13, 26, -21, 27, -26, 35, -25, 38, 45, 38, 45, 30, 17, 20, 39, 7, 39, -7, 39, -32, 26, -32, 21, -42, 15, -46, 10, -47, 10, -38, 4, -37, -6, -38, -7, -46, -1, -46, -1, -53, -14, -53, -18, -54, -23, -56, -25, -54)
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

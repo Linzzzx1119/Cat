@@ -8,6 +8,11 @@
 [ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="6_tvh85"]
 [ext_resource type="PackedScene" uid="uid://b4hp515k1a6gf" path="res://Cat/catplayer.tscn" id="7_itcow"]
 
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_05jr6"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3hvdu"]
+size = Vector2(2358, 319)
+
 [node name="MainUnderSea" type="Node2D" unique_id=1628165358]
 
 [node name="OceanBackground" type="Parallax2D" parent="." unique_id=1255183025]
@@ -36,6 +41,14 @@ position = Vector2(447, 567)
 [node name="Area2D2" parent="Ground" unique_id=1876997955 instance=ExtResource("4_0dip8")]
 position = Vector2(758, 264)
 
+[node name="Ground2" type="StaticBody2D" parent="." unique_id=1471256502]
+position = Vector2(1073, 483)
+physics_material_override = SubResource("PhysicsMaterial_05jr6")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Ground2" unique_id=821112587]
+position = Vector2(108, 218)
+shape = SubResource("RectangleShape2D_3hvdu")
+
 [node name="sand castle" parent="." unique_id=883517286 instance=ExtResource("5_r71t5")]
 position = Vector2(1073, 483)
 
@@ -43,4 +56,4 @@ position = Vector2(1073, 483)
 position = Vector2(1760, 504)
 
 [node name="catplayer" parent="." unique_id=1081864306 instance=ExtResource("7_itcow")]
-position = Vector2(168, 481)
+position = Vector2(162, 399)

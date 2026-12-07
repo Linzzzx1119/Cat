@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://db7q7lctq6l0j" path="res://UI/menu.gd" id="1_wfiwe"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="2_wfiwe"]
+[ext_resource type="Texture2D" uid="uid://df6xts5hbsnam" path="res://UI/猫.png" id="3_4hkxj"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lti8b"]
 bg_color = Color(0.95686275, 0.78039217, 0.84705883, 1)
@@ -41,7 +42,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0.5872753, 0.9867578, 0.9607515, 1)
+color = Color(0.5882353, 0.9882353, 0.9607843, 1)
 
 [node name="GameTitle" type="Label" parent="." unique_id=95011468]
 layout_mode = 0
@@ -94,5 +95,15 @@ theme_override_font_sizes/font_size = 34
 theme_override_styles/normal = SubResource("StyleBoxFlat_mae5d")
 text = "Start"
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=955301863]
+layout_mode = 0
+offset_left = 472.00003
+offset_top = 224.0
+offset_right = 1189.0
+offset_bottom = 860.0
+scale = Vector2(0.3, 0.3)
+texture = ExtResource("3_4hkxj")
+
 [connection signal="pressed" from="ChooseCatButton" to="." method="_on_choose_cat_button_pressed"]
 [connection signal="pressed" from="ChooseMapButton" to="." method="_on_choose_map_button_pressed"]
+[connection signal="pressed" from="Start" to="." method="_on_start_pressed"]

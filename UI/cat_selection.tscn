@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://crys6urqxxsef" path="res://UI/cat_selection.gd" id="1_pokub"]
 [ext_resource type="Texture2D" uid="uid://dqlkh3lmta5m1" path="res://Cat/虎斑猫.png" id="2_66mt0"]
 [ext_resource type="Texture2D" uid="uid://b00ca56r8ryss" path="res://Cat/橘猫.png" id="3_q1ium"]
+[ext_resource type="Texture2D" uid="uid://81pe3hcoc6bh" path="res://Cat/UI暹罗.png" id="4_66mt0"]
 [ext_resource type="Texture2D" uid="uid://8bu56xyqtfbw" path="res://Cat/UI布偶.png" id="4_pokub"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="5_pokub"]
 
@@ -52,12 +53,24 @@ corner_radius_bottom_left = 100
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xwpqq"]
 bg_color = Color(0.92941177, 0.9607843, 0.78039217, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jbn6b"]
 bg_color = Color(0.83002746, 0.7545682, 0.29491213, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6ono6"]
 bg_color = Color(0.92941177, 0.9607843, 0.78039217, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wfiwe"]
 bg_color = Color(0.54509807, 0.94509804, 0.99215686, 1)
@@ -108,9 +121,9 @@ color = Color(0.5882353, 0.9882353, 0.9607843, 1)
 [node name="虎斑猫" type="Button" parent="." unique_id=1896144955]
 layout_mode = 0
 offset_left = 32.0
-offset_top = 168.0
+offset_top = 192.0
 offset_right = 2540.0
-offset_bottom = 2676.0
+offset_bottom = 2700.0
 scale = Vector2(0.1, 0.1)
 theme_override_styles/normal = SubResource("StyleBoxFlat_smges")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_66mt0")
@@ -122,9 +135,9 @@ icon = ExtResource("2_66mt0")
 [node name="橘猫" type="Button" parent="." unique_id=1541739303]
 layout_mode = 0
 offset_left = 872.00006
-offset_top = 168.00002
+offset_top = 192.00002
 offset_right = 2731.2593
-offset_bottom = 2027.2592
+offset_bottom = 2051.2593
 scale = Vector2(0.135, 0.135)
 theme_override_styles/normal = SubResource("StyleBoxFlat_pokub")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_jly35")
@@ -137,21 +150,24 @@ icon_alignment = 1
 [node name="暹罗猫" type="Button" parent="." unique_id=173481944]
 layout_mode = 0
 offset_left = 312.0
-offset_top = 168.0
-offset_right = 563.0
-offset_bottom = 419.0
+offset_top = 192.0
+offset_right = 814.0
+offset_bottom = 692.0
+scale = Vector2(0.5, 0.5)
 theme_override_styles/normal = SubResource("StyleBoxFlat_xwpqq")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_jbn6b")
 theme_override_styles/hover = SubResource("StyleBoxFlat_6ono6")
 toggle_mode = true
 button_group = SubResource("ButtonGroup_q1ium")
+icon = ExtResource("4_66mt0")
+icon_alignment = 1
 
 [node name="布偶猫" type="Button" parent="." unique_id=985126572]
 layout_mode = 0
 offset_left = 592.0
-offset_top = 168.0
+offset_top = 192.0
 offset_right = 1624.9218
-offset_bottom = 1200.9218
+offset_bottom = 1224.9218
 scale = Vector2(0.243, 0.243)
 theme_override_styles/normal = SubResource("StyleBoxFlat_wfiwe")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_xpkrf")
@@ -163,14 +179,24 @@ icon_alignment = 1
 
 [node name="BackButton" type="Button" parent="." unique_id=1626136271]
 layout_mode = 0
-offset_left = 872.0
-offset_top = 528.0
-offset_right = 1040.0
-offset_bottom = 570.0
+offset_left = 896.0
+offset_top = 536.0
+offset_right = 1064.0
+offset_bottom = 578.0
 theme_override_colors/font_color = Color(0.6156863, 0.9882353, 0.9647059, 1)
 theme_override_fonts/font = ExtResource("5_pokub")
 theme_override_font_sizes/font_size = 34
 theme_override_styles/normal = SubResource("StyleBoxFlat_v8is4")
 text = "Back"
+
+[node name="Label" type="Label" parent="." unique_id=720058379]
+layout_mode = 0
+offset_left = 80.0
+offset_top = 56.0
+offset_right = 1040.0
+offset_bottom = 120.0
+theme_override_fonts/font = ExtResource("5_pokub")
+theme_override_font_sizes/font_size = 64
+text = "Choose Your Cat"
 
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://yx2r6qbmtv8i"
-path="res://.godot/imported/pixil-frame-0.png-ad73aed19b00fd55eeaf2db0cae8f8ff.ctex"
+uid="uid://crpjimplxivxf"
+path="res://.godot/imported/SeaShore.png-38c94a0f1c8e2453c308c3c10c9c8bbc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://pixil-frame-0.png"
-dest_files=["res://.godot/imported/pixil-frame-0.png-ad73aed19b00fd55eeaf2db0cae8f8ff.ctex"]
+source_file="res://background/SeaShore.png"
+dest_files=["res://.godot/imported/SeaShore.png-38c94a0f1c8e2453c308c3c10c9c8bbc.ctex"]
 
 [params]
 

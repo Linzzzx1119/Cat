@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://d3ojelv2lytwo"]
+
+[ext_resource type="Texture2D" uid="uid://c2km1umntelvn" path="res://Cat/虎斑猫跳.png" id="1_xpfnn"]
+
+[node name="虎斑猫跳" type="Area2D" unique_id=1830484927]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=623458385]
+polygon = PackedVector2Array(-454, -547, -603, -395, -603, -191, -601, -45, -857, 149, -857, 202, -750, 400, -703, 448, -547, 449, -542, 401, -53, 402, 352, 405, 588, 404, 588, 459, 858, 459, 859, 409, 903, 409, 906, 206, 948, 203, 951, 96, 908, 91, 755, -251, 603, -453, 399, -599, 349, -602, 146, -344, 3, -200, -396, -210, -393, -336, -297, -344, -247, -400, -245, -504, -296, -547)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1895213671]
+texture = ExtResource("1_xpfnn")

@@ -6,7 +6,8 @@ func _process(delta):
 	position.x-=speed*delta 
 	
 	if position.x<-100:
-		position.x=randi_range(1200,1800)
+		position.x=1200
+		
 
 
 func _on_area_entered(area: Area2D) -> void:

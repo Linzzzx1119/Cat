@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://cinb55dgmtl4k"]
+
+[ext_resource type="Script" uid="uid://bnckns258qk1x" path="res://area_2d.gd" id="1_g48ay"]
+[ext_resource type="Texture2D" uid="uid://c5rd2osk6pw4e" path="res://Obstacles/orange coral.png" id="2_v3q82"]
+
+[node name="Area2D" type="Area2D" unique_id=381671004]
+script = ExtResource("1_g48ay")
+
+[node name="OrangeCoral" type="Sprite2D" parent="." unique_id=1002270693]
+position = Vector2(65, -12.9999695)
+scale = Vector2(0.16875, 0.163125)
+texture = ExtResource("2_v3q82")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1045002110]

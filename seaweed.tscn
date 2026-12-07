@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://b4cngjbdgov7p"]
 
 [ext_resource type="Script" uid="uid://bnclb552w403c" path="res://purple_coral.gd" id="1_61xuo"]
-[ext_resource type="Texture2D" uid="uid://hrh1fiohho6i" path="res://Obstacles/purple coral.png" id="2_8u7o2"]
+[ext_resource type="Texture2D" uid="uid://2b3bo7r462wi" path="res://Obstacles/pixil-frame-0 (1)_副本2.png" id="2_61xuo"]
 
 [node name="purple coral" type="Area2D" unique_id=1531988102]
 script = ExtResource("1_61xuo")
 
-[node name="PurpleCoral" type="Sprite2D" parent="." unique_id=1719565218]
-position = Vector2(4, 32)
-scale = Vector2(0.16823529, 0.14470588)
-texture = ExtResource("2_8u7o2")
+[node name="PixilFrame0(1)副本2" type="Sprite2D" parent="." unique_id=296703602]
+position = Vector2(3.0517578e-05, -1.9999084)
+scale = Vector2(0.11124999, 0.11687498)
+texture = ExtResource("2_61xuo")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=135563332]
-polygon = PackedVector2Array(-24, -55, -24, -48, -14, -28, -30, -32, -53, -16, -53, -7, -25, 1, -36, 2, -36, 11, -29, 19, -24, 22, -13, 22, -13, 26, -21, 27, -26, 35, -25, 38, 45, 38, 45, 30, 17, 20, 39, 7, 39, -7, 39, -32, 26, -32, 21, -42, 15, -46, 10, -47, 10, -38, 4, -37, -6, -38, -7, -46, -1, -46, -1, -53, -14, -53, -18, -54, -23, -56, -25, -54)
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=784250270]
+polygon = PackedVector2Array(-64, 47, -68, 40, -64, 39, -76, 27, -75, 21, -67, 15, -71, 12, -71, 6, -65, 1, -64, -13, -67, -13, -71, -20, -71, -32, -67, -35, -60, -31, -61, -21, -58, -21, -54, -13, -50, -5, -50, 6, -54, 16, -51, 17, -50, 28, -53, 28, -53, 36, -32, 35, -32, 32, -39, 31, -46, 24, -46, 17, -43, 16, -43, 14, -46, 14, -46, 6, -43, 6, -43, 3, -36, -2, -36, -6, -54, -18, -54, -19, -44, -28, -43, -31, -50, -36, -50, -42, -31, -62, -26, -62, -26, -52, -29, -50, -29, -44, -26, -44, -25, -47, -19, -47, -18, -43, -15, -42, -14, -37, -18, -34, -18, -33, -7, -23, -8, -17, -18, -9, -18, 1, -15, 2, -14, 10, -25, 17, -25, 24, -29, 25, -29, 28, -21, 34, -11, 35, -14, 31, -14, 16, -7, 6, 2, 1, 0, -2, -3, -2, -3, -15, 6, -6, 7, -17, 4, -17, 4, -36, 7, -38, 9, -39, 11, -36, 13, -36, 14, -29, 18, -28, 18, -21, 21, -20, 21, -18, 24, -17, 24, -6, 21, -4, 17, 1, 25, 3, 25, 8, 21, 12, 14, 12, 10, 9, 11, 21, 7, 21, 6, 24, 0, 24, 0, 28, -4, 31, 3, 35, 14, 36, 15, 40, 17, 40, 17, 42, 15, 43, 14, 47)
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

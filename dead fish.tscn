@@ -1,17 +1,17 @@
 [gd_scene format=3 uid="uid://bg7thov88ioke"]
 
 [ext_resource type="Script" uid="uid://bnclb552w403c" path="res://purple_coral.gd" id="1_rqfqh"]
-[ext_resource type="Texture2D" uid="uid://hrh1fiohho6i" path="res://Obstacles/purple coral.png" id="2_ps2qp"]
+[ext_resource type="Texture2D" uid="uid://d03vbiahlkmvh" path="res://Obstacles/dead fish.png" id="2_rqfqh"]
 
 [node name="purple coral" type="Area2D" unique_id=1531988102]
 script = ExtResource("1_rqfqh")
 
-[node name="PurpleCoral" type="Sprite2D" parent="." unique_id=1719565218]
-position = Vector2(4, 32)
-scale = Vector2(0.16823529, 0.14470588)
-texture = ExtResource("2_ps2qp")
+[node name="DeadFish" type="Sprite2D" parent="." unique_id=1538232119]
+position = Vector2(-7.999996, -29.999998)
+scale = Vector2(0.12000008, 0.106562495)
+texture = ExtResource("2_rqfqh")
 
-[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=135563332]
-polygon = PackedVector2Array(-24, -55, -24, -48, -14, -28, -30, -32, -53, -16, -53, -7, -25, 1, -36, 2, -36, 11, -29, 19, -24, 22, -13, 22, -13, 26, -21, 27, -26, 35, -25, 38, 45, 38, 45, 30, 17, 20, 39, 7, 39, -7, 39, -32, 26, -32, 21, -42, 15, -46, 10, -47, 10, -38, 4, -37, -6, -38, -7, -46, -1, -46, -1, -53, -14, -53, -18, -54, -23, -56, -25, -54)
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=2044938059]
+polygon = PackedVector2Array(49, 49, 38, 42, 38, 28, 30, 21, 19, 29, 24, 18, 16, 14, 8, 20, 14, 11, 4, 7, -4, 15, 1, 3, -11, 7, -6, -1, -14, -5, -21, 4, -46, -10, -51, -22, -41, -30, -28, -29, -9, -19, -12, -10, -2, -3, 4, -10, 9, -10, 5, 0, 14, 4, 23, -3, 18, 8, 24, 11, 37, 3, 29, 13, 33, 16, 45, 10, 39, 20, 68, 25, 72, 34, 52, 33, 50, 48, 49, 51)
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

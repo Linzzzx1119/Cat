@@ -61,6 +61,5 @@ position = Vector2(1082, 476)
 [node name="purple coral" parent="." unique_id=1531988102 instance=ExtResource("4_1bvp3")]
 position = Vector2(1649, 514)
 
-[node name="catplayer" parent="." unique_id=1081864306 instance=ExtResource("5_lquwl")]
-position = Vector2(146, 429)
-scale = Vector2(0.76, 0.80000246)
+[node name="catplayer2" parent="." unique_id=1081864306 instance=ExtResource("5_lquwl")]
+position = Vector2(135, 427.00003)

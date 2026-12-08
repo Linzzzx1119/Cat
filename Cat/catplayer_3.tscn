@@ -12,4 +12,4 @@ script = ExtResource("1_1wnh5")
 position = Vector2(-381, 190)
 
 [node name="JumpCat3" parent="." unique_id=1243594932 groups=["catplayer"] instance=ExtResource("2_1wnh5")]
-position = Vector2(-533, -613)
+position = Vector2(-533, -681.18115)

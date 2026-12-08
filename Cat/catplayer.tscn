@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://uxid7rx3xh1u" path="res://Cat/WalkCat.tscn" id="3_nnt78"]
 
 [node name="catplayer" type="Node2D" unique_id=1081864306]
+scale = Vector2(0.75, 0.74)
 script = ExtResource("1_nnt78")
 
 [node name="JumpCat" parent="." unique_id=292744305 instance=ExtResource("2_nnt78")]

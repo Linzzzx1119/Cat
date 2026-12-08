@@ -5,11 +5,12 @@
 [ext_resource type="PackedScene" uid="uid://d3ojelv2lytwo" path="res://Cat/虎斑猫跳.tscn" id="3_jfx3i"]
 
 [node name="catplayer2" type="Node2D" unique_id=1841996149]
-scale = Vector2(0.2, 0.2)
+scale = Vector2(0.15, 0.15)
 script = ExtResource("1_vntei")
 
 [node name="WalkCat2" parent="." unique_id=1191198701 instance=ExtResource("2_6uoom")]
 position = Vector2(155, 465)
+scale = Vector2(0.95, 0.9)
 
 [node name="JumpCat2" parent="." unique_id=1830484927 instance=ExtResource("3_jfx3i")]
 position = Vector2(131, -771.00006)

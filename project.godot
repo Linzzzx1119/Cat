@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Cat"
-run/main_scene="uid://djlt203gby8bs"
+run/main_scene="uid://n7wmcbkog8q6"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+GameData="*uid://dnubiekgcdmq7"
 
 [display]
 

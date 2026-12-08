@@ -199,4 +199,8 @@ theme_override_fonts/font = ExtResource("5_pokub")
 theme_override_font_sizes/font_size = 64
 text = "Choose Your Cat"
 
+[connection signal="pressed" from="虎斑猫" to="." method="_on_虎斑猫_pressed"]
+[connection signal="pressed" from="橘猫" to="." method="_on_橘猫_pressed"]
+[connection signal="pressed" from="暹罗猫" to="." method="_on_暹罗猫_pressed"]
+[connection signal="pressed" from="布偶猫" to="." method="_on_布偶猫_pressed"]
 [connection signal="pressed" from="BackButton" to="." method="_on_back_button_pressed"]

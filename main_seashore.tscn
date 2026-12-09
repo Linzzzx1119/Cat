@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://2n3nucf2wmx4" path="res://sand castle.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cscw41256aftv" path="res://assets/fishes/fish2.tscn" id="4_272bh"]
-[ext_resource type="PackedScene" uid="uid://b4hp515k1a6gf" path="res://Cat/catplayer.tscn" id="5_lquwl"]
+[ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://cat_spawn.tscn" id="7_bmuco"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tello"]
 
@@ -61,5 +61,5 @@ position = Vector2(1082, 476)
 [node name="purple coral" parent="." unique_id=1531988102 instance=ExtResource("4_1bvp3")]
 position = Vector2(1649, 514)
 
-[node name="catplayer2" parent="." unique_id=1081864306 instance=ExtResource("5_lquwl")]
-position = Vector2(135, 427.00003)
+[node name="CatSpawn" parent="." unique_id=927193383 instance=ExtResource("7_bmuco")]
+position = Vector2(116, 476)

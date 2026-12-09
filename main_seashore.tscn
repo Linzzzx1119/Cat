@@ -2,10 +2,8 @@
 
 [ext_resource type="Texture2D" uid="uid://b3lg66efjfc1" path="res://background/像素风灰岩地面平台.png" id="2_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://crpjimplxivxf" path="res://background/SeaShore.png" id="2_5vw27"]
-[ext_resource type="PackedScene" uid="uid://brcs4whcilray" path="res://assets/fishes/fish1.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://2n3nucf2wmx4" path="res://sand castle.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="4_1bvp3"]
-[ext_resource type="PackedScene" uid="uid://cscw41256aftv" path="res://assets/fishes/fish2.tscn" id="4_272bh"]
 [ext_resource type="PackedScene" uid="uid://b4hp515k1a6gf" path="res://Cat/catplayer.tscn" id="5_lquwl"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tello"]
@@ -36,24 +34,12 @@ scale = Vector2(0.67, 0.67)
 texture = ExtResource("2_0xm2m")
 centered = false
 
-[node name="Area2D" parent="Ground2" unique_id=1338925745 instance=ExtResource("3_1bvp3")]
-position = Vector2(447, 567)
-
-[node name="Area2D2" parent="Ground2" unique_id=1876997955 instance=ExtResource("4_272bh")]
-position = Vector2(758, 264)
-
 [node name="Ground" type="StaticBody2D" parent="." unique_id=68109930]
 physics_material_override = SubResource("PhysicsMaterial_tello")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Ground" unique_id=150384234]
 position = Vector2(1182, 701)
 shape = SubResource("RectangleShape2D_tello")
-
-[node name="Area2D" parent="." unique_id=1381146521 instance=ExtResource("3_1bvp3")]
-position = Vector2(1632, 149)
-
-[node name="Area2D2" parent="." unique_id=1415055519 instance=ExtResource("4_272bh")]
-position = Vector2(1390, 251)
 
 [node name="sand castle" parent="." unique_id=883517286 instance=ExtResource("3_h2yge")]
 position = Vector2(1082, 476)

@@ -2,8 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://c13c62s1ox0b8" path="res://background/海底.jpg" id="1_05jr6"]
 [ext_resource type="Texture2D" uid="uid://b3lg66efjfc1" path="res://background/像素风灰岩地面平台.png" id="2_3hvdu"]
-[ext_resource type="PackedScene" uid="uid://brcs4whcilray" path="res://assets/fishes/fish1.tscn" id="3_ikva0"]
-[ext_resource type="PackedScene" uid="uid://cscw41256aftv" path="res://assets/fishes/fish2.tscn" id="4_0dip8"]
 [ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="6_tvh85"]
 [ext_resource type="PackedScene" uid="uid://b4cngjbdgov7p" path="res://seaweed.tscn" id="7_ikva0"]
 [ext_resource type="PackedScene" uid="uid://ds0qd5ksperih" path="res://shells.tscn" id="8_0dip8"]
@@ -36,12 +34,6 @@ position = Vector2(1, 110)
 scale = Vector2(0.67, 0.67)
 texture = ExtResource("2_3hvdu")
 centered = false
-
-[node name="Area2D" parent="Ground" unique_id=1338925745 instance=ExtResource("3_ikva0")]
-position = Vector2(447, 567)
-
-[node name="Area2D2" parent="Ground" unique_id=1876997955 instance=ExtResource("4_0dip8")]
-position = Vector2(758, 264)
 
 [node name="Ground2" type="StaticBody2D" parent="." unique_id=1471256502]
 position = Vector2(1073, 483)

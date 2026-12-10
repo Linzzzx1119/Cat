@@ -14,3 +14,6 @@ position = Vector2(-381, 190)
 
 [node name="JumpCat3" parent="." unique_id=1243594932 groups=["catplayer"] instance=ExtResource("2_1wnh5")]
 position = Vector2(-533, -681.18115)
+
+[connection signal="area_entered" from="WalkCat3" to="." method="_on_walk_cat_3_area_entered"]
+[connection signal="area_entered" from="JumpCat3" to="." method="_on_jump_cat_3_area_entered"]

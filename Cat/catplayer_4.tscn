@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cf3g1crrfvikc"]
+
+[ext_resource type="Script" uid="uid://5rarrupmw0mv" path="res://Cat/catplayer_4.gd" id="1_sulyc"]
+
+[node name="catplayer_4" type="Node2D" unique_id=564924495]
+script = ExtResource("1_sulyc")

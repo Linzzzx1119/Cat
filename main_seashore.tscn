@@ -5,10 +5,12 @@
 [ext_resource type="Texture2D" uid="uid://crpjimplxivxf" path="res://background/SeaShore.png" id="2_5vw27"]
 [ext_resource type="PackedScene" uid="uid://brcs4whcilray" path="res://assets/fishes/fish1.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://2n3nucf2wmx4" path="res://sand castle.tscn" id="3_h2yge"]
-[ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="4_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cscw41256aftv" path="res://assets/fishes/fish2.tscn" id="4_272bh"]
 [ext_resource type="PackedScene" uid="uid://b4hp515k1a6gf" path="res://Cat/catplayer.tscn" id="5_lquwl"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="8_bl2lw"]
+[ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="8_bl2lw"]
+[ext_resource type="PackedScene" uid="uid://q1yhmlltnc06" path="res://volleyball.tscn" id="7_bl2lw"]
+[ext_resource type="PackedScene" uid="uid://bg7thov88ioke" path="res://dead fish.tscn" id="8_d77gd"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tello"]
 
@@ -61,9 +63,16 @@ position = Vector2(1390, 251)
 [node name="sand castle" parent="." unique_id=883517286 instance=ExtResource("3_h2yge")]
 position = Vector2(1082, 476)
 
-[node name="purple coral" parent="." unique_id=1531988102 instance=ExtResource("4_1bvp3")]
-position = Vector2(1649, 514)
+[node name="CatSpawn" parent="." unique_id=927193383 instance=ExtResource("7_bmuco")]
+position = Vector2(116, 476)
 
+[node name="purple coral" parent="." unique_id=1531988102 instance=ExtResource("7_bl2lw")]
+position = Vector2(468, 256)
+[node name="purple coral2" parent="." unique_id=1425587534 instance=ExtResource("8_d77gd")]
+
+position = Vector2(2222, 534)
+position = Vector2(116, 476)
+[node name="CatSpawn" parent="." unique_id=927193383 instance=ExtResource("7_bmuco")]
 [node name="catplayer2" parent="." unique_id=1081864306 groups=["catplayer"] instance=ExtResource("5_lquwl")]
 position = Vector2(135, 427.00003)
 

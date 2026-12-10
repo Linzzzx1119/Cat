@@ -1,7 +1,11 @@
 extends Node2D
 
 var distance := 0.0
-var obstacle_scene=preload("res://volleyball.tscn")
+var obstacle_scenes = [
+	preload("res://volleyball.tscn"),
+	preload("res://sand castle.tscn"),
+	preload("res://shells.tscn")
+]
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
@@ -14,7 +18,13 @@ func _process(delta: float) -> void:
 
 
 func _on_obstacles_timer_timeout() -> void:
-	var obstacle=obstacle_scene.instantiate()
+	var selected_scene=obstacle_scenes.pick_random()
+	var obstacle=selected_scene.instantiate()
 	add_child(obstacle)
 	obstacle.position=Vector2(1200,500)
-	get_node("obstacles Timer").wait_time = randf_range(1.5, 3.0)
+	get_node("obstacles Timer").wait_time = randf_range(2.5, 3.0)
+	
+	if selected_scene==preload("res://volleyball.tscn"):
+		obstacle.position=Vector2(1200,300)
+	else:
+		obstacle.position=Vector2(1200,500)

@@ -7,8 +7,8 @@
 [ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="6_tvh85"]
 [ext_resource type="PackedScene" uid="uid://b4cngjbdgov7p" path="res://seaweed.tscn" id="7_ikva0"]
 [ext_resource type="PackedScene" uid="uid://ds0qd5ksperih" path="res://shells.tscn" id="8_0dip8"]
+[ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://cat_spawn.tscn" id="9_ikva0"]
 [ext_resource type="PackedScene" uid="uid://bnxckg0xfp404" path="res://orange coral.tscn" id="9_r71t5"]
-[ext_resource type="PackedScene" uid="uid://cpesoel0evwrh" path="res://Cat/catplayer_3.tscn" id="11_r71t5"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_05jr6"]
 
@@ -63,5 +63,5 @@ position = Vector2(2684, 521)
 [node name="purple coral4" parent="." unique_id=1409421033 instance=ExtResource("9_r71t5")]
 position = Vector2(1285, 514)
 
-[node name="catplayer3" parent="." unique_id=183898420 instance=ExtResource("11_r71t5")]
-position = Vector2(137, 422)
+[node name="CatSpawn" parent="." unique_id=927193383 instance=ExtResource("9_ikva0")]
+position = Vector2(141, 483)

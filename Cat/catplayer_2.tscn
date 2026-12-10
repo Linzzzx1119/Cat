@@ -9,9 +9,9 @@ scale = Vector2(0.15, 0.15)
 script = ExtResource("1_vntei")
 
 [node name="WalkCat2" parent="." unique_id=1191198701 instance=ExtResource("2_6uoom")]
-position = Vector2(155, 465)
+position = Vector2(-2.666687, 2.6667786)
 scale = Vector2(0.95, 0.9)
 
 [node name="JumpCat2" parent="." unique_id=1830484927 instance=ExtResource("3_jfx3i")]
-position = Vector2(131, -771.00006)
+position = Vector2(-26.666672, -1233.3333)
 scale = Vector2(0.9, 0.9)

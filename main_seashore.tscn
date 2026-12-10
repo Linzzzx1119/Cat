@@ -96,3 +96,5 @@ theme_override_colors/font_color = Color(0, 0, 0, 0.5176471)
 theme_override_fonts/font = ExtResource("8_bl2lw")
 theme_override_font_sizes/font_size = 30
 text = "Distance = 0"
+[node name="CatSpawn" parent="." unique_id=927193383 instance=ExtResource("7_bmuco")]
+position = Vector2(116, 476)

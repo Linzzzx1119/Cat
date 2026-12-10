@@ -1,12 +1,15 @@
 [gd_scene format=3 uid="uid://d17hpdh6jejdb"]
 
+[ext_resource type="Script" uid="uid://fxty76uj72wl" path="res://Distance.gd" id="1_d77gd"]
 [ext_resource type="Texture2D" uid="uid://b3lg66efjfc1" path="res://background/像素风灰岩地面平台.png" id="2_0xm2m"]
 [ext_resource type="Texture2D" uid="uid://crpjimplxivxf" path="res://background/SeaShore.png" id="2_5vw27"]
 [ext_resource type="PackedScene" uid="uid://brcs4whcilray" path="res://assets/fishes/fish1.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://2n3nucf2wmx4" path="res://sand castle.tscn" id="3_h2yge"]
 [ext_resource type="PackedScene" uid="uid://cscw41256aftv" path="res://assets/fishes/fish2.tscn" id="4_272bh"]
-[ext_resource type="PackedScene" uid="uid://q1yhmlltnc06" path="res://volleyball.tscn" id="7_bl2lw"]
 [ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://cat_spawn.tscn" id="7_bmuco"]
+[ext_resource type="PackedScene" uid="uid://b4hp515k1a6gf" path="res://Cat/catplayer.tscn" id="5_lquwl"]
+[ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="8_bl2lw"]
+[ext_resource type="PackedScene" uid="uid://q1yhmlltnc06" path="res://volleyball.tscn" id="7_bl2lw"]
 [ext_resource type="PackedScene" uid="uid://bg7thov88ioke" path="res://dead fish.tscn" id="8_d77gd"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tello"]
@@ -15,6 +18,7 @@
 size = Vector2(2358, 319)
 
 [node name="Main" type="Node2D" unique_id=1628165358]
+script = ExtResource("1_d77gd")
 
 [node name="SeashoreBackgroun" type="Parallax2D" parent="." unique_id=1600957698]
 scale = Vector2(1.0000001, 1)
@@ -67,3 +71,37 @@ position = Vector2(468, 256)
 
 [node name="purple coral2" parent="." unique_id=1425587534 instance=ExtResource("8_d77gd")]
 position = Vector2(2222, 534)
+[node name="CatSpawn" parent="." unique_id=927193383 instance=ExtResource("7_bmuco")]
+position = Vector2(116, 476)
+[node name="catplayer2" parent="." unique_id=1081864306 groups=["catplayer"] instance=ExtResource("5_lquwl")]
+position = Vector2(135, 427.00003)
+
+[node name="fish count" type="Label" parent="." unique_id=601199630]
+offset_left = 677.0
+offset_top = 22.0
+offset_right = 1037.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0, 0, 0, 0.5176471)
+theme_override_fonts/font = ExtResource("8_bl2lw")
+theme_override_font_sizes/font_size = 30
+text = "Fish count = 0"
+
+[node name="Star count" type="Label" parent="." unique_id=1063523297]
+offset_left = 677.0
+offset_top = 68.0
+offset_right = 1037.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0, 0, 0, 0.5176471)
+theme_override_fonts/font = ExtResource("8_bl2lw")
+theme_override_font_sizes/font_size = 30
+text = "Star count = 0"
+
+[node name="Distance" type="Label" parent="." unique_id=351749967]
+offset_left = 678.0
+offset_top = 110.0
+offset_right = 1038.0
+offset_bottom = 156.0
+theme_override_colors/font_color = Color(0, 0, 0, 0.5176471)
+theme_override_fonts/font = ExtResource("8_bl2lw")
+theme_override_font_sizes/font_size = 30
+text = "Distance = 0"

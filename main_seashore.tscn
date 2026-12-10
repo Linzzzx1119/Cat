@@ -69,7 +69,7 @@ position = Vector2(116, 476)
 position = Vector2(468, 256)
 
 [node name="purple coral2" parent="." unique_id=1425587534 instance=ExtResource("8_d77gd")]
-position = Vector2(554, 463)
+position = Vector2(1765, 493)
 
 [node name="fish count" type="Label" parent="." unique_id=601199630]
 offset_left = 677.0
@@ -103,3 +103,5 @@ text = "Distance = 0"
 
 [node name="obstacles Timer" type="Timer" parent="." unique_id=2003545440]
 autostart = true
+
+[connection signal="timeout" from="obstacles Timer" to="." method="_on_obstacles_timer_timeout"]

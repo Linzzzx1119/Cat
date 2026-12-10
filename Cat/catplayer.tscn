@@ -14,3 +14,6 @@ position = Vector2(25, -198.00002)
 [node name="WalkCat" parent="." unique_id=1167560482 instance=ExtResource("3_nnt78")]
 position = Vector2(33, 44)
 script = null
+
+[connection signal="area_entered" from="JumpCat" to="." method="_on_jump_cat_area_entered"]
+[connection signal="area_entered" from="WalkCat" to="." method="_on_walk_cat_area_entered"]

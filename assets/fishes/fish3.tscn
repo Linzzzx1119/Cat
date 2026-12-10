@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_dqxko"]
 size = Vector2(1192, 705)
 
-[node name="Area2D" type="Area2D" unique_id=1289324833]
+[node name="Area2D" type="Area2D" unique_id=1289324833 groups=["Fish"]]
 scale = Vector2(0.1, 0.1)
 script = ExtResource("1_2vm58")
 

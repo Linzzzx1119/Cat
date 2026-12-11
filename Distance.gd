@@ -4,7 +4,8 @@ var distance := 0.0
 var obstacle_scenes = [
 	preload("res://volleyball.tscn"),
 	preload("res://sand castle.tscn"),
-	preload("res://shells.tscn")
+	preload("res://shells.tscn"),
+	preload ("res://dead fish.tscn")
 ]
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:

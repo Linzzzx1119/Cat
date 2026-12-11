@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://crpjimplxivxf" path="res://background/SeaShore.png" id="2_5vw27"]
 [ext_resource type="PackedScene" uid="uid://brcs4whcilray" path="res://assets/fishes/fish1.tscn" id="3_1bvp3"]
 [ext_resource type="PackedScene" uid="uid://cscw41256aftv" path="res://assets/fishes/fish2.tscn" id="4_272bh"]
-[ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://cat_spawn.tscn" id="7_bmuco"]
+[ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://Cat/cat_spawn.tscn" id="7_bmuco"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="8_bl2lw"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tello"]

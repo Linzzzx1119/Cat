@@ -8,10 +8,10 @@
 scale = Vector2(0.035, 0.035)
 script = ExtResource("1_sulyc")
 
-[node name="WalkCat4" parent="." unique_id=979573946 instance=ExtResource("2_3h43e")]
+[node name="WalkCat4" parent="." unique_id=979573946 groups=["catplayer"] instance=ExtResource("2_3h43e")]
 position = Vector2(-1800, 2466.666)
 scale = Vector2(5, 5)
 
-[node name="JumpCat4" parent="." unique_id=228140041 instance=ExtResource("3_20yug")]
+[node name="JumpCat4" parent="." unique_id=228140041 groups=["catplayer"] instance=ExtResource("3_20yug")]
 position = Vector2(-266.6667, -4966.667)
 scale = Vector2(4, 4.5)

@@ -1,6 +1,9 @@
 extends Node2D
 
-var cat_scene = [preload("res://Cat/catplayer_2.tscn"),preload("res://Cat/catplayer_3.tscn"),preload("res://Cat/catplayer.tscn")]
+var cat_scene = [preload("res://Cat/catplayer_2.tscn"),
+preload("res://Cat/catplayer.tscn"),
+preload("res://Cat/catplayer_3.tscn"),
+preload("res://Cat/catplayer_4.tscn")]
 # Called when the node enters the scene tree for the first time.
 var fish_count := 0
 var star_count := 0

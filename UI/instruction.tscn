@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://5r8gksvojh4e"]
+
+[ext_resource type="Script" uid="uid://b81ohnc330jx2" path="res://UI/instruction.gd" id="1_ocjaq"]
+[ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="1_sjrpk"]
+[ext_resource type="Texture2D" uid="uid://c273fdwt8tmv6" path="res://assets/fishes/fish1.png" id="2_50hd0"]
+[ext_resource type="Texture2D" uid="uid://2sk5wrk3qyfv" path="res://assets/fishes/fish2.png" id="3_v2ttw"]
+[ext_resource type="Texture2D" uid="uid://d03vbiahlkmvh" path="res://Obstacles/dead fish.png" id="4_06eni"]
+[ext_resource type="Texture2D" uid="uid://c5rd2osk6pw4e" path="res://Obstacles/orange coral.png" id="5_ocjaq"]
+[ext_resource type="Texture2D" uid="uid://2b3bo7r462wi" path="res://Obstacles/pixil-frame-0 (1)_副本2.png" id="6_6vtcq"]
+[ext_resource type="Texture2D" uid="uid://c6vb0ivdhewb5" path="res://Obstacles/pixil-frame-0 (1)_副本3.png" id="7_6vbpd"]
+[ext_resource type="Texture2D" uid="uid://hrh1fiohho6i" path="res://Obstacles/purple coral.png" id="8_frbc5"]
+[ext_resource type="Texture2D" uid="uid://dsfsd18mrjuqh" path="res://Obstacles/sand castle.png" id="9_m4s61"]
+[ext_resource type="Texture2D" uid="uid://b1ftvmffkuumi" path="res://Obstacles/volleybal.png" id="10_wsmj8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_06eni"]
+bg_color = Color(0.9524676, 0.8738589, 0.8270588, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="Instruction" type="Control" unique_id=1945428259]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ocjaq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1635920527]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.5882353, 0.9882353, 0.9607843, 1)
+
+[node name="Label" type="Label" parent="." unique_id=997276689]
+layout_mode = 0
+offset_left = 216.0
+offset_top = 48.0
+offset_right = 920.0
+offset_bottom = 112.0
+theme_override_fonts/font = ExtResource("1_sjrpk")
+theme_override_font_sizes/font_size = 64
+text = "How To Play"
+
+[node name="Continue" type="Button" parent="." unique_id=924725939]
+layout_mode = 0
+offset_left = 432.0
+offset_top = 552.0
+offset_right = 688.0
+offset_bottom = 608.0
+theme_override_colors/font_color = Color(0.5882353, 0.9882353, 0.9607843, 1)
+theme_override_fonts/font = ExtResource("1_sjrpk")
+theme_override_font_sizes/font_size = 30
+theme_override_styles/normal = SubResource("StyleBoxFlat_06eni")
+text = "Continue"
+
+[node name="Fish1" type="Sprite2D" parent="." unique_id=393176789]
+position = Vector2(256.1, 237.4)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_50hd0")
+
+[node name="Fish2" type="Sprite2D" parent="." unique_id=1189703373]
+position = Vector2(352.1, 333.4)
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("3_v2ttw")
+
+[node name="Collect" type="Label" parent="." unique_id=132341458]
+layout_mode = 0
+offset_left = 216.10004
+offset_top = 431.4
+offset_right = 408.10004
+offset_bottom = 455.4
+theme_override_fonts/font = ExtResource("1_sjrpk")
+theme_override_font_sizes/font_size = 24
+text = "Collect!"
+
+[node name="Aovid" type="Label" parent="." unique_id=1264379745]
+layout_mode = 0
+offset_left = 736.0
+offset_top = 432.0
+offset_right = 880.0
+offset_bottom = 456.0
+theme_override_fonts/font = ExtResource("1_sjrpk")
+theme_override_font_sizes/font_size = 24
+text = "Avoid!"
+
+[node name="DeadFish" type="Sprite2D" parent="." unique_id=1470890929]
+position = Vector2(648, 200)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("4_06eni")
+
+[node name="OrangeCoral" type="Sprite2D" parent="." unique_id=2063432228]
+position = Vector2(688, 344)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("5_ocjaq")
+
+[node name="PixilFrame0(1)副本2" type="Sprite2D" parent="." unique_id=612006931]
+position = Vector2(832, 200.00003)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("6_6vtcq")
+
+[node name="PixilFrame0(1)副本3" type="Sprite2D" parent="." unique_id=1653180688]
+position = Vector2(880, 336)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("7_6vbpd")
+
+[node name="PurpleCoral" type="Sprite2D" parent="." unique_id=1684974501]
+position = Vector2(936, 224.00003)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("8_frbc5")
+
+[node name="SandCastle" type="Sprite2D" parent="." unique_id=659559993]
+position = Vector2(792, 312)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("9_m4s61")
+
+[node name="Volleybal" type="Sprite2D" parent="." unique_id=1813399773]
+position = Vector2(960.00006, 344)
+scale = Vector2(0.09, 0.09)
+texture = ExtResource("10_wsmj8")
+
+[node name="Label2" type="Label" parent="." unique_id=965542662]
+layout_mode = 0
+offset_left = 176.0
+offset_top = 472.0
+offset_right = 976.0
+offset_bottom = 512.0
+theme_override_fonts/font = ExtResource("1_sjrpk")
+theme_override_font_sizes/font_size = 40
+text = "Press Space To Jump!"
+
+[connection signal="pressed" from="Continue" to="." method="_on_continue_pressed"]

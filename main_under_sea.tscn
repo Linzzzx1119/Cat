@@ -7,7 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="6_tvh85"]
 [ext_resource type="PackedScene" uid="uid://b4cngjbdgov7p" path="res://seaweed.tscn" id="7_ikva0"]
 [ext_resource type="PackedScene" uid="uid://ds0qd5ksperih" path="res://shells.tscn" id="8_0dip8"]
-[ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://cat_spawn.tscn" id="9_ikva0"]
+[ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://Cat/cat_spawn.tscn" id="9_ikva0"]
 [ext_resource type="PackedScene" uid="uid://bnxckg0xfp404" path="res://orange coral.tscn" id="9_r71t5"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_05jr6"]

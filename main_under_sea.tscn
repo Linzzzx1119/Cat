@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://ds0qd5ksperih" path="res://shells.tscn" id="8_0dip8"]
 [ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://Cat/cat_spawn.tscn" id="9_ikva0"]
 [ext_resource type="PackedScene" uid="uid://bnxckg0xfp404" path="res://orange coral.tscn" id="9_r71t5"]
+[ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="10_0dip8"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_05jr6"]
 
@@ -58,3 +59,33 @@ position = Vector2(1285, 514)
 
 [node name="CatSpawn" parent="." unique_id=927193383 instance=ExtResource("9_ikva0")]
 position = Vector2(141, 483)
+
+[node name="fish count" type="Label" parent="." unique_id=1795427136]
+offset_left = 677.0
+offset_top = 22.0
+offset_right = 1037.0
+offset_bottom = 68.0
+theme_override_colors/font_color = Color(0, 0, 0, 0.5176471)
+theme_override_fonts/font = ExtResource("10_0dip8")
+theme_override_font_sizes/font_size = 30
+text = "Fish count = 0"
+
+[node name="Star count" type="Label" parent="." unique_id=2037730682]
+offset_left = 677.0
+offset_top = 68.0
+offset_right = 1037.0
+offset_bottom = 114.0
+theme_override_colors/font_color = Color(0, 0, 0, 0.5176471)
+theme_override_fonts/font = ExtResource("10_0dip8")
+theme_override_font_sizes/font_size = 30
+text = "Star count = 0"
+
+[node name="Distance" type="Label" parent="." unique_id=1661273799]
+offset_left = 678.0
+offset_top = 110.0
+offset_right = 1038.0
+offset_bottom = 156.0
+theme_override_colors/font_color = Color(0, 0, 0, 0.5176471)
+theme_override_fonts/font = ExtResource("10_0dip8")
+theme_override_font_sizes/font_size = 30
+text = "Distance = 0"

@@ -6,7 +6,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_qkns4"]
 radius = 330.05453
 
-[node name="Area2D" type="Area2D" unique_id=1338925745]
+[node name="Area2D" type="Area2D" unique_id=1338925745 groups=["Fish"]]
 scale = Vector2(0.15, 0.15)
 script = ExtResource("1_ri66h")
 

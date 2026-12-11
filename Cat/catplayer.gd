@@ -2,6 +2,9 @@ extends Node2D
 
 var walk_cat
 var jump_cat
+var fish_count := 0
+var star_count := 0
+var distance := 0.0
 
 func _ready():
 	walk_cat = get_node("WalkCat/Sprite2D")
@@ -26,3 +29,31 @@ func _process(delta):
 		jump_cat.visible = false
 		jump_cat.get_parent().monitoring = false
 		jump_cat.get_parent().monitorable = false
+		
+func set_fish_count(new_fish_count: int) -> void:
+	fish_count = new_fish_count
+	print(fish_count)
+	get_tree().root.get_node("Main/fish count").text = "Fish count = " + str(fish_count)
+	
+		
+func set_star_count(new_star_count: int) -> void:
+	star_count = new_star_count
+	get_tree().root.get_node("Main/Star count").text = "Star count = " + str(star_count)
+
+func _on_walk_cat_area_entered(area: Area2D) -> void:
+	if area.is_in_group("Fish"):
+		set_fish_count(fish_count + 1)
+		
+	if fish_count > 1:
+		set_star_count(star_count+1)
+	elif fish_count > 5:
+		set_star_count(star_count+2)
+	
+func _on_jump_cat_area_entered(area: Area2D) -> void:
+	if area.is_in_group("Fish"):
+		set_fish_count(fish_count + 1)
+		
+	if fish_count > 1:
+		set_star_count(star_count == 1)
+	elif fish_count > 5:
+		set_star_count(star_count == 2)

@@ -6,7 +6,7 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qkns4"]
 size = Vector2(263, 190)
 
-[node name="Area2D" type="Area2D" unique_id=1876997955]
+[node name="Area2D" type="Area2D" unique_id=1876997955 groups=["Fish"]]
 scale = Vector2(0.4, 0.4)
 script = ExtResource("1_wirog")
 

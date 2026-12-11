@@ -32,32 +32,33 @@ func _process(delta):
 func set_fish_count(new_fish_count: int) -> void:
 	fish_count = new_fish_count
 	print(fish_count)
-	get_tree().root.get_node("Main/fish count").text = "Fish count = " + str(fish_count)
+	get_tree().current_scene.get_node("fish count").text = "Fish count = " + str(fish_count)
 	
 		
 func set_star_count(new_star_count: int) -> void:
 	star_count = new_star_count
-	get_tree().root.get_node("Main/Star count").text = "Star count = " + str(star_count)
+	get_tree().current_scene.get_node("Star count").text = "Star count = " + str(star_count)
 
+	if star_count >= 3: 
+		await get_tree().create_timer(1).timeout
+		get_tree().change_scene_to_file("res://UI/game_over_Win.tscn")
 
 func _on_walk_cat_3_area_entered(area: Area2D) -> void:
 	if area.is_in_group("Fish"):
 		set_fish_count(fish_count + 1)
-		
-	if fish_count > 1:
-		set_star_count(star_count+1)
-	elif fish_count > 5:
-		set_star_count(star_count+2)
-
+		update_stars()
 #connect signal
 
 func _on_jump_cat_3_area_entered(area: Area2D) -> void:
 	if area.is_in_group("Fish"):
 		set_fish_count(fish_count + 1)
-		
-	if fish_count > 1:
-		set_star_count(star_count == 1)
-	elif fish_count > 5:
-		set_star_count(star_count == 2)
-
+		update_stars()
+	
 #connect signal
+func update_stars() -> void:
+	if fish_count > 5:
+		set_star_count(3)
+	elif fish_count > 3:
+		set_star_count(2)
+	elif fish_count > 1:
+		set_star_count(1)

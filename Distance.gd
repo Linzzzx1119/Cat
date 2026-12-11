@@ -1,6 +1,7 @@
 extends Node2D
 
 var distance := 0.0
+var scroll_speed := 500
 var obstacle_scenes = [
 	preload("res://volleyball.tscn"),
 	preload("res://sand castle.tscn"),
@@ -15,7 +16,9 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 @warning_ignore("unused_parameter")
 func _process(delta: float) -> void:
-	pass
+	distance += scroll_speed * delta
+	var distance_show := int(distance/250.0)
+	get_node("Distance").text = "Distance = " + str(distance_show)
 
 
 func _on_obstacles_timer_timeout() -> void:

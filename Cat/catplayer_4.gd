@@ -1,33 +1,33 @@
 extends Node2D
 
-var walk_cat3
-var jump_cat3
+var walk_cat4
+var jump_cat4
 var fish_count := 0
 var star_count := 0
 var distance := 0.0 
 
 func _ready():
-	walk_cat3 = get_node("WalkCat3")
-	jump_cat3 = get_node("JumpCat3")
-	jump_cat3.visible = false
+	walk_cat4 = get_node("WalkCat4")
+	jump_cat4= get_node("JumpCat4")
+	jump_cat4.visible = false
 
 func _process(delta):
 	if Input.is_action_pressed("ui_accept"):
-		walk_cat3.visible = false
-		walk_cat3.monitoring = false
-		walk_cat3.monitorable = false
+		walk_cat4.visible = false
+		walk_cat4.monitoring = false
+		walk_cat4.monitorable = false
 
-		jump_cat3.visible = true
-		jump_cat3.monitoring = true
-		jump_cat3.monitorable = true
+		jump_cat4.visible = true
+		jump_cat4.monitoring = true
+		jump_cat4.monitorable = true
 	else:
-		walk_cat3.visible = true
-		walk_cat3.monitoring= true
-		walk_cat3.monitorable = true
+		walk_cat4.visible = true
+		walk_cat4.monitoring= true
+		walk_cat4.monitorable = true
 
-		jump_cat3.visible = false
-		jump_cat3.monitoring = false
-		jump_cat3.monitorable = false
+		jump_cat4.visible = false
+		jump_cat4.monitoring = false
+		jump_cat4.monitorable = false
 		
 func set_fish_count(new_fish_count: int) -> void:
 	fish_count = new_fish_count

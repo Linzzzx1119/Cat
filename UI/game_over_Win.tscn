@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://bs5a2vmfoyhvk"]
+
+[ext_resource type="Script" uid="uid://d1f81rrxi4mgj" path="res://UI/game_over.gd" id="1_wydt7"]
+[ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="2_iyvwn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jawqf"]
+bg_color = Color(0.7058824, 0.8235294, 0.972549, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3y5qq"]
+bg_color = Color(0.9361445, 0.7480523, 0.8596612, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[node name="GameOver_Win" type="Control" unique_id=1896373229]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_wydt7")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1615200560]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.5882353, 0.9882353, 0.9607843, 1)
+
+[node name="Label2" type="Label" parent="." unique_id=1494958530]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -376.0
+offset_top = 278.0
+offset_right = 374.0
+offset_bottom = 434.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_iyvwn")
+theme_override_font_sizes/font_size = 50
+text = " Congrats in 
+getting 3 stars
+     !^w^!"
+
+[node name="Label" type="Label" parent="." unique_id=1045481308]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -399.0
+offset_top = 123.0
+offset_right = 401.0
+offset_bottom = 223.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_iyvwn")
+theme_override_font_sizes/font_size = 100
+text = "You Win!"
+
+[node name="Restart" type="Button" parent="." unique_id=665266487]
+layout_mode = 0
+offset_left = 93.0
+offset_top = 468.0
+offset_right = 469.0
+offset_bottom = 564.0
+theme_override_colors/font_color = Color(0.5882353, 0.9882353, 0.9607843, 1)
+theme_override_fonts/font = ExtResource("2_iyvwn")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_jawqf")
+text = "Restart"
+
+[node name="Menu" type="Button" parent="." unique_id=537946235]
+layout_mode = 0
+offset_left = 701.0
+offset_top = 469.0
+offset_right = 965.0
+offset_bottom = 565.0
+theme_override_colors/font_color = Color(0.5882353, 0.9882353, 0.9607843, 1)
+theme_override_fonts/font = ExtResource("2_iyvwn")
+theme_override_font_sizes/font_size = 48
+theme_override_styles/normal = SubResource("StyleBoxFlat_3y5qq")
+text = "Menu
+"
+
+[connection signal="pressed" from="Restart" to="." method="_on_restart_pressed"]
+[connection signal="pressed" from="Menu" to="." method="_on_menu_pressed"]

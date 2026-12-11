@@ -1,6 +1,17 @@
 [gd_scene format=3 uid="uid://cf3g1crrfvikc"]
 
 [ext_resource type="Script" uid="uid://5rarrupmw0mv" path="res://Cat/catplayer_4.gd" id="1_sulyc"]
+[ext_resource type="PackedScene" uid="uid://d3tit3gg580c6" path="res://Cat/布偶猫.tscn" id="2_3h43e"]
+[ext_resource type="PackedScene" uid="uid://dwqs6d3s0tu7d" path="res://Cat/布偶猫跳.tscn" id="3_20yug"]
 
 [node name="catplayer_4" type="Node2D" unique_id=564924495]
+scale = Vector2(0.035, 0.035)
 script = ExtResource("1_sulyc")
+
+[node name="WalkCat4" parent="." unique_id=979573946 instance=ExtResource("2_3h43e")]
+position = Vector2(-1800, 2466.666)
+scale = Vector2(5, 5)
+
+[node name="JumpCat4" parent="." unique_id=228140041 instance=ExtResource("3_20yug")]
+position = Vector2(-266.6667, -4966.667)
+scale = Vector2(4, 4.5)

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://d3tit3gg580c6"]
+
+[ext_resource type="Texture2D" uid="uid://bd3clddv0dja1" path="res://Cat/布偶猫.png" id="1_y4ilh"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sptyb"]
+size = Vector2(1306, 938.75)
+
+[node name="Area2D" type="Area2D" unique_id=979573946]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1082350749]
+position = Vector2(-4, 9)
+texture = ExtResource("1_y4ilh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=741848791]
+position = Vector2(367, -539.625)
+shape = SubResource("RectangleShape2D_sptyb")

@@ -2,12 +2,10 @@
 
 [ext_resource type="Texture2D" uid="uid://c13c62s1ox0b8" path="res://background/海底.jpg" id="1_05jr6"]
 [ext_resource type="Texture2D" uid="uid://b3lg66efjfc1" path="res://background/像素风灰岩地面平台.png" id="2_3hvdu"]
-[ext_resource type="PackedScene" uid="uid://brcs4whcilray" path="res://assets/fishes/fish1.tscn" id="3_ikva0"]
-[ext_resource type="PackedScene" uid="uid://cscw41256aftv" path="res://assets/fishes/fish2.tscn" id="4_0dip8"]
 [ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="6_tvh85"]
 [ext_resource type="PackedScene" uid="uid://b4cngjbdgov7p" path="res://seaweed.tscn" id="7_ikva0"]
 [ext_resource type="PackedScene" uid="uid://ds0qd5ksperih" path="res://shells.tscn" id="8_0dip8"]
-[ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://cat_spawn.tscn" id="9_ikva0"]
+[ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://Cat/cat_spawn.tscn" id="9_ikva0"]
 [ext_resource type="PackedScene" uid="uid://bnxckg0xfp404" path="res://orange coral.tscn" id="9_r71t5"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="10_0dip8"]
 
@@ -38,12 +36,6 @@ scale = Vector2(0.67, 0.67)
 texture = ExtResource("2_3hvdu")
 centered = false
 
-[node name="Area2D" parent="Ground" unique_id=1338925745 instance=ExtResource("3_ikva0")]
-position = Vector2(447, 567)
-
-[node name="Area2D2" parent="Ground" unique_id=1876997955 instance=ExtResource("4_0dip8")]
-position = Vector2(758, 264)
-
 [node name="Ground2" type="StaticBody2D" parent="." unique_id=1471256502]
 position = Vector2(1073, 483)
 physics_material_override = SubResource("PhysicsMaterial_05jr6")
@@ -59,7 +51,8 @@ position = Vector2(1771, 514)
 position = Vector2(703, 514)
 
 [node name="purple coral3" parent="." unique_id=1793039494 instance=ExtResource("8_0dip8")]
-position = Vector2(2684, 521)
+position = Vector2(2125.9998, 203.00006)
+rotation = -0.96554434
 
 [node name="purple coral4" parent="." unique_id=1409421033 instance=ExtResource("9_r71t5")]
 position = Vector2(1285, 514)

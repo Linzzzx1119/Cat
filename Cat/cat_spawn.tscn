@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b88cfkr7bskkv"]
 
-[ext_resource type="Script" uid="uid://bss2uq5ufii0d" path="res://cat_spawn.gd" id="1_bq63w"]
+[ext_resource type="Script" uid="uid://bss2uq5ufii0d" path="res://Cat/cat_spawn.gd" id="1_bq63w"]
 
 [node name="CatSpawn" type="Node2D" unique_id=927193383]
 script = ExtResource("1_bq63w")

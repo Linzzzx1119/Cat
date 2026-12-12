@@ -8,7 +8,6 @@
 [ext_resource type="PackedScene" uid="uid://dixghccxd47r6" path="res://purple coral.tscn" id="6_tvh85"]
 [ext_resource type="PackedScene" uid="uid://b4cngjbdgov7p" path="res://seaweed.tscn" id="7_ikva0"]
 [ext_resource type="PackedScene" uid="uid://ds0qd5ksperih" path="res://shells.tscn" id="8_0dip8"]
-[ext_resource type="PackedScene" uid="uid://cf3g1crrfvikc" path="res://Cat/catplayer_4.tscn" id="9_0dip8"]
 [ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://Cat/cat_spawn.tscn" id="9_ikva0"]
 [ext_resource type="PackedScene" uid="uid://bnxckg0xfp404" path="res://orange coral.tscn" id="9_r71t5"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="10_0dip8"]
@@ -102,6 +101,3 @@ theme_override_colors/font_color = Color(0, 0, 0, 0.5176471)
 theme_override_fonts/font = ExtResource("10_0dip8")
 theme_override_font_sizes/font_size = 30
 text = "Distance = 0"
-
-[node name="catplayer_4" parent="." unique_id=564924495 instance=ExtResource("9_0dip8")]
-position = Vector2(189, 492)

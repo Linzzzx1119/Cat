@@ -6,7 +6,7 @@
 [sub_resource type="CircleShape2D" id="CircleShape2D_h76kw"]
 radius = 34.525352
 
-[node name="purple coral" type="Area2D" unique_id=1531988102]
+[node name="purple coral" type="Area2D" unique_id=1531988102 groups=["obstacles"]]
 script = ExtResource("1_jwhlb")
 
 [node name="Volleybal" type="Sprite2D" parent="." unique_id=282842801]

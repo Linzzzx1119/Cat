@@ -56,9 +56,9 @@ func _on_walk_cat_2_area_entered(area: Area2D) -> void:
 		update_stars()
 		
 func update_stars() -> void:
-	if fish_count > 5:
+	if fish_count > 15:
 		set_star_count(3)
-	elif fish_count > 3:
+	elif fish_count > 10:
 		set_star_count(2)
-	elif fish_count > 1:
+	elif fish_count > 5:
 		set_star_count(1)

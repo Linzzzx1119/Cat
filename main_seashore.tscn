@@ -37,12 +37,6 @@ scale = Vector2(0.67, 0.67)
 texture = ExtResource("2_0xm2m")
 centered = false
 
-[node name="Area2D" parent="Ground2" unique_id=1338925745 instance=ExtResource("3_1bvp3")]
-position = Vector2(447, 567)
-
-[node name="Area2D2" parent="Ground2" unique_id=1876997955 instance=ExtResource("4_272bh")]
-position = Vector2(758, 264)
-
 [node name="Ground" type="StaticBody2D" parent="." unique_id=68109930]
 physics_material_override = SubResource("PhysicsMaterial_tello")
 
@@ -92,4 +86,8 @@ text = "Distance = 0"
 [node name="obstacles Timer" type="Timer" parent="." unique_id=2003545440]
 autostart = true
 
+[node name="Fish Timer" type="Timer" parent="." unique_id=946714187]
+autostart = true
+
 [connection signal="timeout" from="obstacles Timer" to="." method="_on_obstacles_timer_timeout"]
+[connection signal="timeout" from="Fish Timer" to="." method="_on_fish_timer_timeout"]

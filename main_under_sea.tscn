@@ -3,8 +3,6 @@
 [ext_resource type="Texture2D" uid="uid://c13c62s1ox0b8" path="res://background/海底.jpg" id="1_05jr6"]
 [ext_resource type="Script" uid="uid://fxty76uj72wl" path="res://Distance.gd" id="1_ikva0"]
 [ext_resource type="Texture2D" uid="uid://b3lg66efjfc1" path="res://background/像素风灰岩地面平台.png" id="2_3hvdu"]
-[ext_resource type="PackedScene" uid="uid://cscw41256aftv" path="res://assets/fishes/fish2.tscn" id="4_0dip8"]
-[ext_resource type="PackedScene" uid="uid://brcs4whcilray" path="res://assets/fishes/fish1.tscn" id="4_r71t5"]
 [ext_resource type="PackedScene" uid="uid://b88cfkr7bskkv" path="res://Cat/cat_spawn.tscn" id="9_ikva0"]
 [ext_resource type="FontFile" uid="uid://c3rfjj66srghq" path="res://UI/PressStart2P-Regular.ttf" id="10_0dip8"]
 
@@ -35,14 +33,6 @@ position = Vector2(1, 110)
 scale = Vector2(0.67, 0.67)
 texture = ExtResource("2_3hvdu")
 centered = false
-
-[node name="Area2D" parent="Ground" unique_id=1338925745 instance=ExtResource("4_r71t5")]
-position = Vector2(444.99997, 480)
-scale = Vector2(0.18, -0.1800049)
-
-[node name="Area2D3" parent="Ground" unique_id=1876997955 instance=ExtResource("4_0dip8")]
-position = Vector2(936, 285)
-scale = Vector2(0.49673098, 0.49861324)
 
 [node name="Ground2" type="StaticBody2D" parent="." unique_id=1471256502]
 position = Vector2(1073, 483)
@@ -89,4 +79,9 @@ text = "Distance = 0"
 wait_time = 2.0
 autostart = true
 
+[node name="Fish Timer" type="Timer" parent="." unique_id=840347124]
+wait_time = 2.0
+autostart = true
+
 [connection signal="timeout" from="Obstacle timer" to="." method="_on_obstacle_timer_timeout"]
+[connection signal="timeout" from="Fish Timer" to="." method="_on_fish_timer_timeout"]

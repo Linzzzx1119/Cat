@@ -9,8 +9,14 @@ var obstacle_scenes = [
 	preload ("res://dead fish.tscn"),
 	preload("res://orange coral.tscn"),
 	preload("res://purple coral.tscn"),
-	preload("res://seaweed.tscn")
-]
+	preload("res://seaweed.tscn"),
+	] 
+	
+var fish_scenes = [
+	preload("res://assets/fishes/fish1.tscn"),
+	preload("res://assets/fishes/fish2.tscn")
+	]
+	
 var obstacle_queue=[]
 var min_gap=400
 var spawn_distance=400
@@ -46,11 +52,6 @@ func _on_obstacles_timer_timeout() -> void:
 	add_child(obstacle)
 	distance_since_spawn=0
 
-
-
-	
-
-
 func _on_obstacle_timer_timeout() -> void:
 	if can_spawn()==false:
 		return
@@ -71,3 +72,13 @@ func can_spawn():
 		if 1200 - obstacle.position.x < 600:
 			return false
 	return true 
+
+
+func _on_fish_timer_timeout() -> void:
+	var selected_fish = fish_scenes.pick_random()
+	var fish = selected_fish.instantiate()
+	add_child(fish)
+	fish.position = Vector2(1200, randf_range(330,505))
+	fish.speed = scroll_speed
+	get_tree().current_scene.get_node("Fish Timer").wait_time = randf_range(1.8,2)
+	

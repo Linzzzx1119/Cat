@@ -1,5 +1,6 @@
 extends Area2D
 
+var speed:= 0.0
 func _ready() -> void:
 	var tween := create_tween()
 	tween.set_trans(Tween.TRANS_QUAD)
@@ -8,7 +9,7 @@ func _ready() -> void:
 	tween.set_loops()
 
 func _process(delta: float) -> void:
-	pass
+	position.x -= speed * delta
 
 func _on_area_entered(area: Area2D) -> void:
 	queue_free()
